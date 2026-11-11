@@ -35,7 +35,7 @@ import xml.etree.ElementTree as ET
 SOURCE_PAGE = "https://www.cdss.ca.gov/inforesources/ihss/county-ihss-wage-rates"
 SOURCE_FILE = "https://www.cdss.ca.gov/Portals/9/IHSS/ip-cc-wages-by-county.xlsx"
 # The workbook carries several historical tabs; this is the current IP wage tab.
-TARGET_SHEET_NAME = "IP Effective 7-1-2026"
+TARGET_SHEET_NAME = "IP Effective 10-1-2026"
 
 NS = {
     "m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",

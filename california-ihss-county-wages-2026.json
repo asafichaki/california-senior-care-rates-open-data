@@ -3,7 +3,7 @@
   "version": "2026.1",
   "license": "CC BY 4.0",
   "publisher": "California Care Compass (https://californiacarecompass.com/)",
-  "retrieved_at": "2026-07-22T07:11:31+00:00",
+  "retrieved_at": "2026-11-11T09:30:13+00:00",
   "measure_type": "provider_wage",
   "is_private_pay_price": false,
   "what_this_is": "The hourly wage each California county pays an IHSS Individual Provider (in-home caregiver) under the Medi-Cal In-Home Supportive Services program, as approved by CDSS.",
@@ -13,7 +13,7 @@
       "name": "CDSS IHSS county wage rates page",
       "url": "https://www.cdss.ca.gov/inforesources/ihss/county-ihss-wage-rates",
       "file_url": "https://www.cdss.ca.gov/Portals/9/IHSS/ip-cc-wages-by-county.xlsx",
-      "sheet": "IP Effective 7-1-2026",
+      "sheet": "IP Effective 10-1-2026",
       "license": "Public domain (California state government)"
     }
   ],
@@ -30,10 +30,10 @@
     },
     "highest": {
       "county": "San Francisco",
-      "hourly_wage_usd": 23.0
+      "hourly_wage_usd": 25.0
     },
-    "median_hourly_wage_usd": 18.5,
-    "spread_usd": 6.1
+    "median_hourly_wage_usd": 18.75,
+    "spread_usd": 8.1
   },
   "records": [
     {
@@ -54,9 +54,9 @@
     },
     {
       "county": "Amador",
-      "hourly_wage_usd": 18.4,
-      "wage_effective_date": "2026-01-01",
-      "monthly_fte_illustration_usd": 3189.27,
+      "hourly_wage_usd": 19.4,
+      "wage_effective_date": "2026-08-01",
+      "monthly_fte_illustration_usd": 3362.6,
       "measure_type": "provider_wage",
       "is_private_pay_price": false
     },
@@ -94,9 +94,9 @@
     },
     {
       "county": "Del Norte",
-      "hourly_wage_usd": 18.5,
-      "wage_effective_date": "2026-01-01",
-      "monthly_fte_illustration_usd": 3206.61,
+      "hourly_wage_usd": 19.5,
+      "wage_effective_date": "2026-09-01",
+      "monthly_fte_illustration_usd": 3379.94,
       "measure_type": "provider_wage",
       "is_private_pay_price": false
     },
@@ -278,9 +278,9 @@
     },
     {
       "county": "Placer",
-      "hourly_wage_usd": 18.5,
-      "wage_effective_date": "2026-01-01",
-      "monthly_fte_illustration_usd": 3206.61,
+      "hourly_wage_usd": 19.38,
+      "wage_effective_date": "2026-09-01",
+      "monthly_fte_illustration_usd": 3359.14,
       "measure_type": "provider_wage",
       "is_private_pay_price": false
     },
@@ -334,9 +334,9 @@
     },
     {
       "county": "San Francisco",
-      "hourly_wage_usd": 23.0,
-      "wage_effective_date": "2026-01-01",
-      "monthly_fte_illustration_usd": 3986.59,
+      "hourly_wage_usd": 25.0,
+      "wage_effective_date": "2026-09-01",
+      "monthly_fte_illustration_usd": 4333.25,
       "measure_type": "provider_wage",
       "is_private_pay_price": false
     },
@@ -407,7 +407,7 @@
     {
       "county": "Siskiyou",
       "hourly_wage_usd": 16.9,
-      "wage_effective_date": "2026-01-01",
+      "wage_effective_date": "2026-09-01",
       "monthly_fte_illustration_usd": 2929.28,
       "measure_type": "provider_wage",
       "is_private_pay_price": false

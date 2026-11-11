@@ -30,5 +30,5 @@ DCID. Observation date: 2026; unit: USD per hour.
 
 ## Provenance
 Every value is fetched live from the CDSS IHSS county wage workbook
-(`ip-cc-wages-by-county.xlsx`, worksheet "IP Effective 7-1-2026") by
-`scripts/fetch_ihss_county_wages.py`, retrieved 2026-07-22.
+(`ip-cc-wages-by-county.xlsx`, worksheet "IP Effective 10-1-2026") by
+`scripts/fetch_ihss_county_wages.py`, retrieved 2026-11-11.
