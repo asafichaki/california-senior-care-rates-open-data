@@ -35,7 +35,7 @@ import xml.etree.ElementTree as ET
 SOURCE_PAGE = "https://www.cdss.ca.gov/inforesources/ihss/county-ihss-wage-rates"
 SOURCE_FILE = "https://www.cdss.ca.gov/Portals/9/IHSS/ip-cc-wages-by-county.xlsx"
 # The workbook carries several historical tabs; this is the current IP wage tab.
-TARGET_SHEET_NAME = "IP Effective 10-1-2026"
+TARGET_SHEET_NAME = "IP Effective 12-1-2026"
 
 NS = {
     "m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",
@@ -225,7 +225,7 @@ def main():
 
     dataset = {
         "dataset_name": "California IHSS Individual Provider County Wage Rates 2026",
-        "version": "2026.1",
+        "version": "2026.3",
         "license": "CC BY 4.0",
         "publisher": "California Care Compass (https://californiacarecompass.com/)",
         "retrieved_at": retrieved_at,

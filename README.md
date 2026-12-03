@@ -5,7 +5,9 @@ Every figure in this repository is fetched live from a named government source b
 a committed, standard-library-only script. No number is typed by hand, estimated,
 or benchmarked to a proprietary survey.
 
-**Version 2026.2 — data retrieved 2026-11-11** (CDSS worksheet `IP Effective 10-1-2026`). Changes since 2026.1: San Francisco $23.00 → $25.00, Del Norte $18.50 → $19.50, Placer $18.50 → $19.38, Amador $18.40 → $19.40 (Siskiyou effective date updated, wage unchanged).
+**Version 2026.3 — data retrieved 2026-12-03** (CDSS worksheet `IP Effective 12-1-2026`). Changes since 2026.2: Santa Clara $20.44 → $21.54, Solano $18.10 → $19.10, Lake $17.55 → $18.00 (all effective 2026-11-01), Yuba $18.78 → $19.26, El Dorado $17.40 → $17.80 (both effective 2026-12-01).
+
+Earlier: 2026.2 (2026-11-11, worksheet `IP Effective 10-1-2026`): San Francisco $23.00 → $25.00, Del Norte $18.50 → $19.50, Placer $18.50 → $19.38, Amador $18.40 → $19.40.
 
 ![IHSS Individual Provider hourly wage by California county, 2026](examples/ihss-county-wage-spread.svg)
 
@@ -41,7 +43,7 @@ invent it.
 - 58 of 58 California counties covered.
 - Lowest IHSS Individual Provider wage: **Siskiyou, $16.90/hour.**
 - Highest IHSS Individual Provider wage: **San Francisco, $25.00/hour.**
-- Median county wage: **$18.75/hour.** County-to-county spread: **$8.10/hour.**
+- Median county wage: **$18.79/hour.** County-to-county spread: **$8.10/hour.**
 - All wages carry a `wage_effective_date`; most took effect during 2026.
 
 (The headline numbers above are reproduced by running the script below; they are
@@ -66,7 +68,7 @@ python3 scripts/fetch_ihss_county_wages.py
 ```
 
 The script downloads `ip-cc-wages-by-county.xlsx` from CDSS, parses the
-`IP Effective 10-1-2026` worksheet directly from the XLSX ZIP/XML (via `zipfile` +
+`IP Effective 12-1-2026` worksheet directly from the XLSX ZIP/XML (via `zipfile` +
 `xml.etree`), and writes the CSV and JSON. Use `--dry-run` to fetch and print
 without writing files.
 
@@ -74,7 +76,7 @@ without writing files.
 
 - **Page:** [CDSS IHSS county wage rates](https://www.cdss.ca.gov/inforesources/ihss/county-ihss-wage-rates)
 - **File:** `https://www.cdss.ca.gov/Portals/9/IHSS/ip-cc-wages-by-county.xlsx`
-- **Worksheet used:** `IP Effective 10-1-2026`
+- **Worksheet used:** `IP Effective 12-1-2026`
 - **License of source:** public domain (California state government).
 
 All provider wages are set by individual counties (typically negotiated with local
@@ -97,7 +99,7 @@ to refresh.
 
 Data and code released under **CC BY 4.0**. Attribution:
 
-> California Care Compass. *California Senior Care Rates — Open Data.* Version 2026.2
-> (retrieved 2026-11-11). https://github.com/asafichaki/california-senior-care-rates-open-data
+> California Care Compass. *California Senior Care Rates — Open Data.* Version 2026.3
+> (retrieved 2026-12-03). https://github.com/asafichaki/california-senior-care-rates-open-data
 
 Published by [California Care Compass](https://californiacarecompass.com/).

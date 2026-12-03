@@ -1,9 +1,9 @@
 {
   "dataset_name": "California IHSS Individual Provider County Wage Rates 2026",
-  "version": "2026.1",
+  "version": "2026.3",
   "license": "CC BY 4.0",
   "publisher": "California Care Compass (https://californiacarecompass.com/)",
-  "retrieved_at": "2026-11-11T09:30:13+00:00",
+  "retrieved_at": "2026-12-03T09:02:27+00:00",
   "measure_type": "provider_wage",
   "is_private_pay_price": false,
   "what_this_is": "The hourly wage each California county pays an IHSS Individual Provider (in-home caregiver) under the Medi-Cal In-Home Supportive Services program, as approved by CDSS.",
@@ -13,7 +13,7 @@
       "name": "CDSS IHSS county wage rates page",
       "url": "https://www.cdss.ca.gov/inforesources/ihss/county-ihss-wage-rates",
       "file_url": "https://www.cdss.ca.gov/Portals/9/IHSS/ip-cc-wages-by-county.xlsx",
-      "sheet": "IP Effective 10-1-2026",
+      "sheet": "IP Effective 12-1-2026",
       "license": "Public domain (California state government)"
     }
   ],
@@ -32,7 +32,7 @@
       "county": "San Francisco",
       "hourly_wage_usd": 25.0
     },
-    "median_hourly_wage_usd": 18.75,
+    "median_hourly_wage_usd": 18.79,
     "spread_usd": 8.1
   },
   "records": [
@@ -102,9 +102,9 @@
     },
     {
       "county": "El Dorado",
-      "hourly_wage_usd": 17.4,
-      "wage_effective_date": "2026-01-01",
-      "monthly_fte_illustration_usd": 3015.94,
+      "hourly_wage_usd": 17.8,
+      "wage_effective_date": "2026-12-01",
+      "monthly_fte_illustration_usd": 3085.27,
       "measure_type": "provider_wage",
       "is_private_pay_price": false
     },
@@ -166,9 +166,9 @@
     },
     {
       "county": "Lake",
-      "hourly_wage_usd": 17.55,
-      "wage_effective_date": "2026-01-01",
-      "monthly_fte_illustration_usd": 3041.94,
+      "hourly_wage_usd": 18.0,
+      "wage_effective_date": "2026-11-01",
+      "monthly_fte_illustration_usd": 3119.94,
       "measure_type": "provider_wage",
       "is_private_pay_price": false
     },
@@ -374,9 +374,9 @@
     },
     {
       "county": "Santa Clara",
-      "hourly_wage_usd": 20.44,
-      "wage_effective_date": "2026-01-01",
-      "monthly_fte_illustration_usd": 3542.87,
+      "hourly_wage_usd": 21.54,
+      "wage_effective_date": "2026-11-01",
+      "monthly_fte_illustration_usd": 3733.53,
       "measure_type": "provider_wage",
       "is_private_pay_price": false
     },
@@ -414,9 +414,9 @@
     },
     {
       "county": "Solano",
-      "hourly_wage_usd": 18.1,
-      "wage_effective_date": "2026-01-01",
-      "monthly_fte_illustration_usd": 3137.27,
+      "hourly_wage_usd": 19.1,
+      "wage_effective_date": "2026-11-01",
+      "monthly_fte_illustration_usd": 3310.6,
       "measure_type": "provider_wage",
       "is_private_pay_price": false
     },
@@ -494,9 +494,9 @@
     },
     {
       "county": "Yuba",
-      "hourly_wage_usd": 18.78,
-      "wage_effective_date": "2026-01-01",
-      "monthly_fte_illustration_usd": 3255.14,
+      "hourly_wage_usd": 19.26,
+      "wage_effective_date": "2026-12-01",
+      "monthly_fte_illustration_usd": 3338.34,
       "measure_type": "provider_wage",
       "is_private_pay_price": false
     }
